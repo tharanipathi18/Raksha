@@ -22,7 +22,6 @@ Built by team ARC Syndicate for the iQOO Builders Cup 2026.
 - [Planned tech stack](#planned-tech-stack)
 - [Business model](#business-model)
 - [Roadmap](#roadmap)
-- [Demo and links](#demo-and-links)
 - [Team](#team)
 - [License](#license)
 
@@ -149,27 +148,23 @@ These are early, unvalidated ideas for sustaining the project after the hackatho
 ## Roadmap
 
 - **Round 1 (Idea submission):** Completed in this repository as concept documentation.
-- **Dec 16-20, 2026 (Prototype):** Build a working prototype covering the trigger, recording, location tracking, check-in loop, relative alert, and basic distress keyword detection.
+- **Dec 16-20, 2026 (Prototype, if selected):**
+  - Dec 16: Android project and trigger (Tharanipathi); screens and test audio (Gokul)
+  - Dec 17: recording and location (Tharanipathi); SMS alert and contacts screen (Gokul)
+  - Dec 18: check-in loop and keyword model (Tharanipathi); testing and bug log (Gokul)
+  - Dec 19: join both parts and test the full flow on a real phone together
+  - Dec 20: demo video and README polish (Gokul); final bug fixes and APK (Tharanipathi)
 - **Dec 26-27, 2026 (Grand finale):** Final build and demo for the hackathon finale.
 - **After the hackathon:** Field testing, regional-language expansion, and seeking a pilot with a cab or hostel partner.
 
-## Demo and links
-
-| Resource | Link |
-| --- | --- |
-| Demo video | TBD |
-| Live concept page | TBD |
-| APK | TBD |
-
 ## Team
 
-Team ARC Syndicate
+**Team ARC Syndicate**
 
 | Name | Role |
-| --- | --- |
-| TBD | TBD |
-| TBD | TBD |
-| TBD | TBD |
+|---|---|
+| Tharanipathi | Core app and on-device AI: trigger, background recording, location, check-in loop, fake-shutdown mode, distress detection, encryption and integration |
+| Gokul | UI, testing, demo and documentation: screens, SMS alert, test audio, daily phone testing, demo video, slides and README upkeep |
 
 ## License
 
